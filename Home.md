@@ -13,12 +13,12 @@ open xamoom consists of an open source Google AppEngine API backend, which you c
 All files of the backend are found in the AppEngineApp folder.
 * Just setup a Google AppEngine Project following the instructions by Google.
 * Enter your app Id to app.yaml (replace &lt;YOUR-APP-ID&gt;).
-* Change the the base_url path in config.py to match your app Id (replace <YOUR-APP-ID>).
+* Change the the base_url path in config.py to match your app Id (replace &lt;YOUR-APP-ID&gt;).
 * Deploy that to Google AppEngine following the instructions by Google.
 
 ## Wordpress Plugin
 All files of the backend are found in the WordpressPlugin folder.
-* Change the the api_endpoint path in includes/class-xamoom.php to match your app Id (replace <YOUR-APP-ID>).
+* Change the the api_endpoint path in includes/class-xamoom.php to match your app Id (replace &lt;YOUR-APP-ID&gt;).
 * Deploy to a Wordpress installation of your choice.
 
 ## Android App
