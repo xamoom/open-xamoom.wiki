@@ -20,7 +20,7 @@ All files of the backend are found in the WordpressPlugin folder.
 * Deploy to a Wordpress installation of your choice.
 ## Android App
 Todo
-##iOSApp
+## iOSApp
 Todo
 
 ## Develop stuff on the integration API
