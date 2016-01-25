@@ -17,7 +17,6 @@ All files of the backend are found in the AppEngineApp folder.
 ## Wordpress Plugin
 All files of the backend are found in the WordpressPlugin folder.
 * Change the the api_endpoint path in includes/class-xamoom.php to match your app Id (replace <YOUR-APP-ID>).
-* * `$this->api_endpoint = 'https://<YOUR-APP-ID>.appspot.com/_ah/api/xamoomIntegrationApi/v1/';`
 * Deploy to a Wordpress installation of your choice.
 ## Android App
 Todo
