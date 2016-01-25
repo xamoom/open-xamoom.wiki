@@ -12,7 +12,7 @@ open xamoom consists of an open source Google AppEngine API backend, which you c
 ## Backend
 All files of the backend are found in the AppEngineApp folder.
 * Just setup a Google AppEngine Project following the instructions by Google.
-* Enter your app Id to app.yaml (replace <YOUR-APP-ID>).
+* Enter your app Id to app.yaml (replace &lt;YOUR-APP-ID&gt;).
 * Change the the base_url path in config.py to match your app Id (replace <YOUR-APP-ID>).
 * Deploy that to Google AppEngine following the instructions by Google.
 
