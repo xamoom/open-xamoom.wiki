@@ -25,7 +25,10 @@ All files of the backend are found in the WordpressPlugin folder.
 Todo
 
 ## iOSApp
-Todo
+* In `XMMEnduserApi.m` insert your URL at `NSString * const kApiBaseURLString = @"https://your-url-here/";
+`
+* Update your API-Key in pingeb.org `AppDelegate.m` at `[[XMMEnduserApi sharedInstance] setApiKey:@"your-api-key-here"];`
+* Update the aboutPage contentID in pingeb.org `Globals.m` at `globals.aboutPageId = @"1";`
 
 ## Develop stuff on the integration API
 The integration API can be used to develop integrations into any CMS or website. If you want to develop your own integrations just follow [this guide](https://github.com/xamoom/open-xamoom/wiki/Integration-API).
@@ -33,4 +36,3 @@ The integration API can be used to develop integrations into any CMS or website.
 ## Adding your own CMS
 This version is using plain CSV files to store and manage data, so you might want to change this and make it work on your CMS of choice.
 Todo this you just have to replace the CSVDataProvider.py by an data provider for your CMS. Just keep the method names, return values and paramters and develop your data access that works like this on whatever CMS you want.
-
