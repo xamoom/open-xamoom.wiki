@@ -9,12 +9,8 @@ This API is for example everything we use for our [open-xamoom Wordpress Plugin]
     * [Get Content by Id](#get_content_by_id)
     * [Get Spot Map](#get_spot_map)
 
-# <a name="endpoints"></a>Endpoints
-Production: 
+# <a name="endpoints"></a>Endpoint
 `https://<YOUR-APP-ID>.appspot.com/_ah/api/xamoomIntegrationApi/v1/`
-
-Demo: 
-`https://<YOUR-APP-ID>-demo.appspot.com/_ah/api/xamoomIntegrationApi/v1/`
 
 # <a name="authentication"></a>Authentication
 All methods of this API require a valid API key bound to an active system, either on production or demo environment. The API key has to be sent in ** Authentication ** HTTP Header as plain text.
