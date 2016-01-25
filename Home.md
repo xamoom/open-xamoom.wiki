@@ -22,8 +22,8 @@ All files of the backend are found in the WordpressPlugin folder.
 * Deploy to a Wordpress installation of your choice.
 
 ## Android App
-* In `XamoomEndUserApi.java` insert your URL at '    private static final String apiUrl = "your-url-here";
-'
+* In `XamoomEndUserApi.java` insert your URL at `private static final String apiUrl = "your-url-here";
+`
 * In pingeb.org `secret.xml` insert your APIKey
 * In pingeb.org `Global.java` update the aboutPage contentID
 * In pingeb.org `XamoomPingeborgApp.java` insert your beacon major
